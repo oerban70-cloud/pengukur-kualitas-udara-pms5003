@@ -7,7 +7,7 @@ ke udara yang dihisap kipas kecilnya, lalu ESP32 membaca hasilnya
 lewat UART setiap kira-kira 1 detik.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/02f8RpCXGZI
 
 ## Komponen
 
