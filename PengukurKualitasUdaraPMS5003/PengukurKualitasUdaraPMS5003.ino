@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/02f8RpCXGZI
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Pengukur Kualitas Udara PMS5003 — ESP32 + sensor debu laser + LCD I2C
 //
 // Alat kecil yang mengukur debu halus di udara kamarmu (PM2.5) dan
